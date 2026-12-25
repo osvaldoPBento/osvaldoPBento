@@ -1,4 +1,4 @@
-🖥️ Sistem Developer and Analyst / ​Data Automation Builder 
+🖥️ System Developer and Analyst / ​Data Automation Builder 
 
 ​📧 Mail: osvaldopereirabento@gmail.com - 💼 Me @ [LinkedIn](https://linkedin.com/​in/​osvaldo-​pereira-​bento-577b6544b)
 
